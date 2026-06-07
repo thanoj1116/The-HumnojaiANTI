@@ -1,0 +1,22 @@
+# Dependency folders
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment files
+.env
+server/.env
+client/.env
+
+# Local database file state
+server/data/
+server/data/*.json
+
+# Build directories
+client/dist/
+client/build/
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
